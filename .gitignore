@@ -1,0 +1,33 @@
+# .gitignore for ASP.NET Core & Visual Studio
+# Build results
+bin/
+obj/
+test-files/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vs/
+
+# Logs
+*.log
+Logs/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Database
+*.mdf
+*.ldf
+
+# Publish
+publish/
+
+# Others
+appsettings.Development.json
+appsettings.Local.json
